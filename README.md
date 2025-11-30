@@ -17,7 +17,7 @@ This project analyzes traffic sensor data to predict vehicle speeds using machin
 ## Setup
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/johndutra1/ac_model_eval.git
    cd modeling_demo
    ```
 2. Create a virtual environment:
